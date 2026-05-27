@@ -28,7 +28,7 @@ export const useFetch = async <T>({ endpoint, params, context }: FetchParams): P
   const randomUserAgent = userAgents[Math.floor(Math.random() * userAgents.length)]
 
   const response = await fetch(url.toString(), {
-    headers: { 'Content-Type': 'application/json', 'User-Agent': randomUserAgent }
+    headers: { 'Content-Type': 'application/json', 'User-Agent': randomUserAgent, 'cookie': 'L=english,hindi; gdpr_acceptance=true; DL=english' }
   })
 
   const data = await response.json()
